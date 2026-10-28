@@ -19,7 +19,7 @@
 
 <main class="wrap">
 
-  <p class="muted"><strong>Last updated:</strong> 3 September 2026</p>
+  <p class="muted"><strong>Last updated:</strong> 28 October 2026</p>
 
   <div class="card highlight">
     <h3 style="margin-top:0">The short version</h3>
@@ -67,6 +67,8 @@
     <li>Categories, budgets, savings goals and accounts, including opening
       balances</li>
     <li>Recurring rules</li>
+    <li>Loans you track for EMIs — name, lender, amount, interest rate, tenure
+      and EMI dates</li>
     <li>App preferences (theme, currency, haptics, App Lock, notification
       settings)</li>
     <li>Receipt photos you choose to attach, stored as files in the app's own
@@ -100,6 +102,27 @@
   entirely.</p>
   <p><strong>Receipt photos are not synced</strong> in this version. They stay
   on your device.</p>
+  <h3>Your profile stays on your device</h3>
+  <p><strong>My Profile</strong> holds whatever you choose to add about
+  yourself — your name, email, phone number, date of birth, address, and any
+  optional details such as family members, work or health information — plus
+  an optional photo. All of it is optional, and all of it is stored
+  <strong>only on this device</strong>:</p>
+  <ul class="clean">
+    <li>it is <strong>never synced</strong>, even with sync on, and never sent
+      to us or anyone else;</li>
+    <li>if you sign in, your name, email or phone number from that sign-in may
+      be copied into empty profile fields on the device — nothing travels the
+      other way;</li>
+    <li>it is included in a <strong>JSON backup</strong> file you create
+      yourself (the photo is not), so that restoring the backup on a new phone
+      brings it back;</li>
+    <li>the call, email, WhatsApp, map, link and share buttons hand a number,
+      an address, a link or a contact card to the app you pick; Spendly sends
+      nothing itself.</li>
+  </ul>
+  <p><strong>Settings → Erase all data</strong> deletes the profile and its
+  photo along with everything else.</p>
   <p>Spendly also opts out of Android's own backup system, so the operating
   system does not copy your ledger to Google Drive either. Moving your data to
   a new phone is something you choose to do — with a JSON backup, or with
@@ -119,8 +142,10 @@
       plus the salt needed to re-derive your key on another device.</li>
   </ul>
   <p>Our sign-in provider (Firebase Authentication) also keeps its own security
-  logs, which include the IP address a sign-in came from. We do not build a
-  profile, and there is no automated decision-making. We never sell or share
+  logs, which include the IP address a sign-in came from. Your
+  <strong>My Profile</strong> details are not part of this list — they never
+  leave your device (section 2). We do not build a profile of you, and there is
+  no automated decision-making. We never sell or share
   personal information.</p>
   <p>(If you turn on the optional Money reading section, your device contacts
   news publishers directly to download their public headlines. Those publishers
@@ -226,8 +251,10 @@
   <h2>7. Files you create yourself</h2>
   <p>Spendly can export your data at your request: <strong>CSV export</strong>,
   <strong>JSON backup</strong> and <strong>PDF report</strong> are written to a
-  temporary file and handed to your device's share sheet. CSV and backup import
-  read from a file you pick.</p>
+  temporary file and handed to your device's share sheet. A JSON backup
+  contains your records, preferences and My Profile details (not the photo), so
+  keep it somewhere you trust. CSV and backup import read from a file you
+  pick.</p>
   <p>Once you share a file, where it goes is determined by the app you send it
   to (email, cloud drive, messaging) and is governed by that app's privacy
   policy, not this one. We never see these files.</p>
@@ -239,7 +266,9 @@
       deleted</strong> and is purged automatically after 30 days, or
       immediately if you empty it</li>
     <li><strong>Settings → Erase all data</strong> permanently deletes
-      everything</li>
+      everything, including your profile. It asks for your fingerprint, face
+      or screen lock first (or, on a phone with no screen lock, for you to type
+      ERASE)</li>
     <li>Uninstalling the app removes all of its local data</li>
   </ul>
   <p><strong>With sync off</strong>, we hold no copy, so there is nothing to
