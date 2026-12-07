@@ -19,7 +19,7 @@
 
 <main class="wrap">
 
-  <p class="muted"><strong>Effective:</strong> 4 October 2026</p>
+  <p class="muted"><strong>Effective:</strong> 7 December 2026</p>
 
   <div class="card highlight">
     <h3 style="margin-top:0">The short version</h3>
@@ -47,6 +47,23 @@
   expiry-date detection and QR/barcode scanning run on your phone. Camera
   images used for scanning are processed on the device and are kept only if
   you save them (for example, a scanned document in Doc Vault).</p>
+  <p>The following also run entirely on your phone and send nothing
+  anywhere:</p>
+  <ul class="clean">
+    <li><strong>Pasting a bank or UPI message</strong> into Expenses. Toolpup
+      reads the text you paste from the clipboard; it has no permission to read
+      your SMS inbox.</li>
+    <li><strong>Spotting repeating spends</strong> in your expenses, so you can
+      turn them into regular payments.</li>
+    <li><strong>"In your data" search</strong> on Home, which looks through your
+      own notes, recipes, to-dos and a few other lists as you type. It never
+      looks at passwords, Doc Vault, your profile or notes you have locked with
+      a PIN.</li>
+    <li><strong>The backup reminder.</strong> When you make a backup, Toolpup
+      notes the date on your phone so it can show "Last backup" in Settings and
+      remind you if it has been a while. That date stays on the device only: it
+      is not included in backups and is not sent anywhere.</li>
+  </ul>
 
   <h2>2. Features that use the internet</h2>
   <p>These features send the minimum needed to the service named, only when
@@ -61,6 +78,11 @@
       category, search words and region you pick.</li>
     <li><strong>Translate</strong> — MyMemory (api.mymemory.translated.net) and
       LibreTranslate: the text you ask to translate and the language pair.</li>
+    <li><strong>Translate with Claude</strong> (optional) — Anthropic, only if
+      you switch the assistant on: see section 4.</li>
+    <li><strong>Flashcards "Make cards with Claude"</strong> (optional) —
+      Anthropic, only if you switch the assistant on: only the notes you paste
+      into that sheet, shown to you before sending.</li>
     <li><strong>Scanning models</strong> — Google Play services: a one-time
       download of Google's text and barcode readers; your images never leave
       the phone.</li>
@@ -137,6 +159,17 @@
     <li>Anthropic processes this data under its own terms and privacy policy
       (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>),
       using your API account.</li>
+    <li>Some tools offer one-tap Claude actions: reviewing a month of spending,
+      tidying up a note, translating text, and making flashcards from notes you
+      paste. They appear only while the assistant is on. Each first shows a
+      preview of exactly what it will send (and the fixed instructions Toolpup
+      adds, if you open them) and sends nothing until you tap Send. It goes to
+      Anthropic with your own API key and contains only what the preview shows.
+      For a month review that is your totals, category figures and largest
+      spends for that month; for a note it is that note's title and text; for a
+      translation it is the text you are translating; for flashcards it is the
+      notes you pasted into that sheet. Locked notes are never offered, and
+      nothing Claude returns is saved until you tap to use it.</li>
   </ul>
   <p>Turn the assistant off or delete the key at any time in Settings → Claude
   assistant.</p>
